@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Savora Kitchen — A Fine Dining Experience. Authentic flavors, unforgettable moments. Reserve your table today." />
+  <meta name="keywords" content="Savora Kitchen, fine dining, restaurant, New Delhi, authentic cuisine, reservation" />
+  <meta name="author" content="Velora Web Tech" />
+  <meta property="og:title" content="Savora Kitchen — Fine Dining" />
+  <meta property="og:description" content="Experience culinary excellence at Savora Kitchen. Reserve your table today." />
+  <meta property="og:type" content="website" />
+  <title>Savora Kitchen — A Fine Dining Experience</title>
+
+  <!-- Google Fonts: Cormorant Garamond (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Remix Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════ NAVBAR ════════════ -->
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-script">Savora</span>
+      <span class="logo-sub">K I T C H E N</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#dishes" class="nav-link">Dishes</a></li>
+      <li><a href="#menu" class="nav-link">Menu</a></li>
+      <li><a href="#chefs" class="nav-link">Our Chef</a></li>
+      <li><a href="#gallery" class="nav-link">Gallery</a></li>
+      <li><a href="#reservation" class="nav-link">Reserve</a></li>
+    </ul>
+    <a href="#reservation" class="btn-reserve-nav">Reserve a Table</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-overlay" id="mobileOverlay">
+    <button class="mobile-close" id="mobileClose"><i class="ri-close-line"></i></button>
+    <ul class="mobile-nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#dishes">Dishes</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#chefs">Our Chef</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reservation">Reserve</a></li>
+      <li><a href="#reservation" class="mobile-reserve">Reserve a Table</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══════════════════════════════════════ HERO ══════════════ -->
+  <section id="hero" class="hero">
+    <div class="hero-bg-layer layer-1"></div>
+    <div class="hero-bg-layer layer-2"></div>
+    <div class="hero-overlay"></div>
+
+    <!-- Floating particles canvas -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Decorative floating badge -->
+    <div class="hero-badge reveal-fade">
+      <span class="badge-icon">✦</span>
+      <span>Est. 2008 · New Delhi</span>
+      <span class="badge-icon">✦</span>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up" style="--d:0.1s">A Fine Dining Experience</p>
+      <h1 class="hero-title reveal-up" style="--d:0.3s">
+        Where Flavour<br />
+        <em>Becomes Art</em>
+      </h1>
+      <p class="hero-subtitle reveal-up" style="--d:0.5s">
+        Authentic ingredients, soulful recipes, and an ambiance crafted<br class="br-desk" />
+        for memories that linger long after the last bite.
+      </p>
+      <div class="hero-cta reveal-up" style="--d:0.7s">
+        <a href="#reservation" class="btn-primary">
+          <span>Reserve a Table</span>
+          <i class="ri-arrow-right-up-line"></i>
+        </a>
+        <a href="#menu" class="btn-outline">
+          <span>Explore Menu</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Floating stats strip -->
+    <div class="hero-stats reveal-up" style="--d:0.9s">
+      <div class="h-stat"><strong>16+</strong><span>Years of Excellence</span></div>
+      <div class="h-divider"></div>
+      <div class="h-stat"><strong>85K+</strong><span>Happy Guests</span></div>
+      <div class="h-divider"></div>
+      <div class="h-stat"><strong>120+</strong><span>Signature Dishes</span></div>
+      <div class="h-divider"></div>
+      <div class="h-stat"><strong>4.9★</strong><span>Rating</span></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ ABOUT ════════════ -->
+  <section id="about" class="about section-pad">
+    <div class="container">
+      <div class="deco-text" aria-hidden="true">Story</div>
+
+      <div class="about-grid">
+        <div class="about-images reveal-left">
+          <div class="about-img-main">
+            <img
+              src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80"
+              alt="Savora Kitchen interior"
+              loading="lazy"
+            />
+          </div>
+          <div class="about-img-accent">
+            <img
+              src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=400&q=80"
+              alt="Chef plating a dish"
+              loading="lazy"
+            />
+            <div class="about-award glass-card">
+              <i class="ri-award-fill"></i>
+              <span>Best Fine Dining<br /><strong>Delhi 2024</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text reveal-right">
+          <span class="section-label">Our Story</span>
+          <h2 class="section-title">Crafted with Passion,<br /><em>Served with Soul</em></h2>
+          <p class="about-lead">
+            Savora Kitchen was born from one simple belief — that every meal should tell a story.
+            Founded in 2008 by Chef Arjun Mehta, we have spent over a decade perfecting the art of combining
+            classical Indian flavours with modern global technique.
+          </p>
+          <p class="about-body">
+            Our kitchen is a living canvas where heritage recipes meet contemporary creativity.
+            We source only from trusted local farmers, handpick every spice, and ensure every plate
+            that leaves our kitchen carries a piece of our soul.
+          </p>
+
+          <div class="counters">
+            <div class="counter-item">
+              <strong class="counter" data-target="16">0</strong><span>+</span>
+              <p>Years Experience</p>
+            </div>
+            <div class="counter-item">
+              <strong class="counter" data-target="85">0</strong><span>K+</span>
+              <p>Happy Customers</p>
+            </div>
+            <div class="counter-item">
+              <strong class="counter" data-target="120">0</strong><span>+</span>
+              <p>Signature Dishes</p>
+            </div>
+          </div>
+
+          <a href="#reservation" class="btn-primary">
+            <span>Book Your Table</span>
+            <i class="ri-arrow-right-up-line"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ FEATURED DISHES ══ -->
+  <section id="dishes" class="dishes section-pad dark-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label light">Chef's Picks</span>
+        <h2 class="section-title light">Featured <em>Signatures</em></h2>
+        <p class="section-sub light">Handcrafted masterpieces by Chef Arjun Mehta — each a journey on a plate.</p>
+      </div>
+
+      <div class="dishes-grid">
+        <article class="dish-card reveal-up" style="--d:0.1s">
+          <div class="dish-img-wrap">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=80" alt="Saffron Lamb Raan" loading="lazy" />
+            <div class="dish-badge">Chef Recommended</div>
+          </div>
+          <div class="dish-body">
+            <div class="dish-meta">
+              <span class="dish-cat">Main Course</span>
+              <span class="dish-rating">★ 4.9</span>
+            </div>
+            <h3 class="dish-name">Saffron Lamb Raan</h3>
+            <p class="dish-desc">Slow-roasted for 12 hours in a saffron and rose marinade. Served with saffron jus and roasted root vegetables.</p>
+            <div class="dish-footer">
+              <span class="dish-price">₹2,800</span>
+              <button class="dish-btn">Add to Order <i class="ri-add-line"></i></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish-card reveal-up" style="--d:0.2s">
+          <div class="dish-img-wrap">
+            <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=600&q=80" alt="Truffle Mushroom Risotto" loading="lazy" />
+            <div class="dish-badge">Chef Recommended</div>
+          </div>
+          <div class="dish-body">
+            <div class="dish-meta">
+              <span class="dish-cat">Signature</span>
+              <span class="dish-rating">★ 4.8</span>
+            </div>
+            <h3 class="dish-name">Truffle Mushroom Risotto</h3>
+            <p class="dish-desc">Arborio rice slow-cooked in aged Parmigiano with black truffle oil and wild porcini mushrooms.</p>
+            <div class="dish-footer">
+              <span class="dish-price">₹1,950</span>
+              <button class="dish-btn">Add to Order <i class="ri-add-line"></i></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish-card reveal-up" style="--d:0.3s">
+          <div class="dish-img-wrap">
+            <img src="https://images.unsplash.com/photo-1582716401301-b2407dc7563d?w=600&q=80" alt="Mango Burrata Salad" loading="lazy" />
+          </div>
+          <div class="dish-body">
+            <div class="dish-meta">
+              <span class="dish-cat">Starter</span>
+              <span class="dish-rating">★ 4.7</span>
+            </div>
+            <h3 class="dish-name">Mango Burrata Salad</h3>
+            <p class="dish-desc">Fresh burrata with Alphonso mango, micro-herbs, pickled shallots and passion fruit vinaigrette.</p>
+            <div class="dish-footer">
+              <span class="dish-price">₹1,200</span>
+              <button class="dish-btn">Add to Order <i class="ri-add-line"></i></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish-card reveal-up" style="--d:0.4s">
+          <div class="dish-img-wrap">
+            <img src="https://www.midwestliving.com/thmb/lML3-aFbmWNHGXRqLMfnTUt7Pbg=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/KH_020624_MDWL0264FINAL-copy2_preview-48597259de2941d8bbef7abadb8ed041.jpg" alt="Dark Chocolate Fondant" loading="lazy" />
+            <div class="dish-badge">Best Seller</div>
+          </div>
+          <div class="dish-body">
+            <div class="dish-meta">
+              <span class="dish-cat">Dessert</span>
+              <span class="dish-rating">★ 5.0</span>
+            </div>
+            <h3 class="dish-name">Dark Chocolate Fondant</h3>
+            <p class="dish-desc">70% Valrhona chocolate fondant with salted caramel core, served warm with vanilla bean ice cream.</p>
+            <div class="dish-footer">
+              <span class="dish-price">₹950</span>
+              <button class="dish-btn">Add to Order <i class="ri-add-line"></i></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="section-cta reveal-up">
+        <a href="#menu" class="btn-outline light">View Full Menu <i class="ri-arrow-right-line"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ MENU ══════════════ -->
+  <section id="menu" class="menu-section section-pad">
+    <div class="container">
+      <div class="deco-text" aria-hidden="true">Menu</div>
+      <div class="section-header reveal-up">
+        <span class="section-label">Explore</span>
+        <h2 class="section-title">Our Curated <em>Menu</em></h2>
+        <p class="section-sub">Every ingredient is chosen with intention. Every dish, a conversation.</p>
+      </div>
+
+      <div class="menu-tabs reveal-up">
+        <button class="tab-btn active" data-cat="all">All</button>
+        <button class="tab-btn" data-cat="starters">Starters</button>
+        <button class="tab-btn" data-cat="mains">Main Course</button>
+        <button class="tab-btn" data-cat="desserts">Desserts</button>
+        <button class="tab-btn" data-cat="drinks">Drinks</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <div class="menu-card reveal-up" data-cat="starters">
+          <img src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?w=400&q=80" alt="Gilafi Seekh" loading="lazy" />
+          <div class="mc-body">
+            <div class="mc-top">
+              <h4>Gilafi Seekh Kebab</h4>
+              <span class="mc-price">₹750</span>
+            </div>
+            <p>Minced lamb skewers encased in diced peppers, cooked in clay oven.</p>
+            <div class="mc-bottom">
+              <span class="spicy">🌶 Spicy</span>
+              <span class="mc-rating">★ 4.8</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal-up" data-cat="starters">
+          <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=400&q=80" alt="Tuna Tartare" loading="lazy" />
+          <div class="mc-body">
+            <div class="mc-top">
+              <h4>Sesame Tuna Tartare</h4>
+              <span class="mc-price">₹1,100</span>
+            </div>
+            <p>Sashimi-grade tuna, sesame oil, avocado cream, wonton crisps.</p>
+            <div class="mc-bottom">
+              <span class="mc-rating">★ 4.9</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal-up" data-cat="starters">
+          <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=400&q=80" alt="Burrata" loading="lazy" />
+          <div class="mc-body">
+            <div class="mc-top">
+              <h4>Smoked Burrata</h4>
+              <span class="mc-price">₹900</span>
+            </div>
+            <p>Lightly smoked burrata, cherry tomatoes, basil oil, aged balsamic.</p>
+            <div class="mc-bottom">
+              <span class="mc-rating">★ 4.7</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal-up" data-cat="mains">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&q=80" alt="Lamb Raan" loading="lazy" />
+          <div class="mc-body">
+            <div class="mc-top">
+              <h4>Saffron Lamb Raan</h4>
+              <span class="mc-price">₹2,800</span>
+            </div>
+            <p>12-hour slow-roast, saffron jus, roasted root vegetables.</p>
+            <div class="mc-bottom">
+              <span class="chef-pick">👨‍🍳 Chef's Pick</span>
+              <span class="mc-rating">★ 4.9</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal-up" data-cat="mains">
+          <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=400&q=80" alt="Risotto" loading="lazy" />
+          <div class="mc-body">
+            <div class="mc-top">
+              <h4>Truffle Mushroom Risotto</h4>
+              <span class="mc-price">₹1,950</span>
+            </div>
+            <p>Aged Parmigiano, black truffle oil, wild porcini mushrooms.</p>
+            <div class="mc-bottom">
+              <span class="mc-rating">★ 4.8</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal-up" data-cat="mains">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&q=80" alt="Pan Seared Salmon" loading="lazy" />
+          <div class="mc-body">
+            <div class="mc-top">
+              <h4>Atlantic Salmon Fillet</h4>
+              <span class="mc-price">₹2,200</span>
+            </div>
+            <p>Pan-seared salmon, lemon beurre blanc, asparagus, capers.</p>
+            <div class="mc-bottom">
+              <span class="mc-rating">★ 4.7</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal-up" data-cat="desserts">
+          <img src="https://www.midwestliving.com/thmb/lML3-aFbmWNHGXRqLMfnTUt7Pbg=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/KH_020624_MDWL0264FINAL-copy2_preview-48597259de2941d8bbef7abadb8ed041.jpg" alt="Chocolate Fondant" loading="lazy" />
+          <div class="mc-body">
+            <div class="mc-top">
+              <h4>Dark Chocolate Fondant</h4>
+              <span class="mc-price">₹950</span>
+            </div>
+            <p>Valrhona 70%, salted caramel, vanilla bean ice cream.</p>
+            <div class="mc-bottom">
+              <span class="bestseller">🏅 Best Seller</span>
+              <span class="mc-rating">★ 5.0</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal-up" data-cat="desserts">
+          <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?w=400&q=80" alt="Gulab Jamun Brulee" loading="lazy" />
+          <div class="mc-body">
+            <div class="mc-top">
+              <h4>Gulab Jamun Brûlée</h4>
+              <span class="mc-price">₹700</span>
+            </div>
+            <p>Classic gulab jamun meets crème brûlée in this East-meets-West dessert.</p>
+            <div class="mc-bottom">
+              <span class="mc-rating">★ 4.9</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal-up" data-cat="drinks">
+          <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&q=80" alt="Signature Cocktail" loading="lazy" />
+          <div class="mc-body">
+            <div class="mc-top">
+              <h4>Savora Sunset</h4>
+              <span class="mc-price">₹650</span>
+            </div>
+            <p>House-crafted blend of rose syrup, elderflower, lime and soda.</p>
+            <div class="mc-bottom">
+              <span class="mc-rating">★ 4.8</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal-up" data-cat="drinks">
+          <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&q=80" alt="Matcha Latte" loading="lazy" />
+          <div class="mc-body">
+            <div class="mc-top">
+              <h4>Ceremonial Matcha Latte</h4>
+              <span class="mc-price">₹480</span>
+            </div>
+            <p>Ceremonial-grade Japanese matcha with oat milk and rose foam.</p>
+            <div class="mc-bottom">
+              <span class="mc-rating">★ 4.6</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ RESERVATION + CONTACT (MERGED) ═══ -->
+  <section id="reservation" class="reservation section-pad dark-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label light">Reserve & Visit</span>
+        <h2 class="section-title light">Book a Table or <em>Find Us</em></h2>
+        <p class="section-sub light">Make a reservation or get in touch with us directly.</p>
+      </div>
+
+      <div class="reservation-wrap">
+        <div class="res-left reveal-left">
+          <h2 class="section-title light">Reserve Your<br /><em>Experience</em></h2>
+          <p class="res-desc">
+            We'd love to host you. Fill in your details and our team will confirm your reservation
+            within 2 hours. For large groups or private dining, call us directly.
+          </p>
+          <div class="res-info">
+            <div class="res-info-item">
+              <i class="ri-time-line"></i>
+              <div>
+                <strong>Opening Hours</strong>
+                <span>Mon – Fri: 12 PM – 11 PM</span>
+                <span>Sat – Sun: 11 AM – 12 AM</span>
+              </div>
+            </div>
+            <div class="res-info-item">
+              <i class="ri-phone-line"></i>
+              <div>
+                <strong>Reservations</strong>
+                <span>+91 98765 43210</span>
+              </div>
+            </div>
+            <div class="res-info-item">
+              <i class="ri-map-pin-2-fill"></i>
+              <div>
+                <strong>Address</strong>
+                <span>12, Mehrauli-Gurgaon Road,<br />Sultanpur, New Delhi — 110030</span>
+              </div>
+            </div>
+            <div class="res-info-item">
+              <i class="ri-mail-fill"></i>
+              <div>
+                <strong>Email</strong>
+                <span>hello@savorakitchen.in</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="res-form-wrap reveal-right">
+          <form class="res-form glass-card" id="reservationForm" novalidate>
+            <h3>Make a Reservation</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="resName">Your Name</label>
+                <input type="text" id="resName" placeholder="Arjun Sharma" required />
+              </div>
+              <div class="form-group">
+                <label for="resPhone">Phone Number</label>
+                <input type="tel" id="resPhone" placeholder="+91 98765 43210" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="resDate">Date</label>
+                <input type="date" id="resDate" required />
+              </div>
+              <div class="form-group">
+                <label for="resTime">Time</label>
+                <input type="time" id="resTime" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="resGuests">Number of Guests</label>
+              <select id="resGuests" required>
+                <option value="">Select guests</option>
+                <option value="1">1 Person</option>
+                <option value="2">2 People</option>
+                <option value="3">3 People</option>
+                <option value="4">4 People</option>
+                <option value="5">5 People</option>
+                <option value="6+">6+ People</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="resNote">Special Requests (optional)</label>
+              <textarea id="resNote" rows="3" placeholder="Allergies, preferences, occasion…"></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-width">
+              <span>Confirm Reservation</span>
+              <i class="ri-calendar-check-line"></i>
+            </button>
+            <p class="form-note">We'll confirm your booking within 2 hours via WhatsApp or call.</p>
+          </form>
+        </div>
+      </div>
+
+      <!-- Map -->
+      <div class="contact-map reveal-up" style="margin-top: 60px;">
+        <iframe
+          title="Savora Kitchen Location"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3506.3299505044!2d77.15489831507956!3d28.495844382470067!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1f0a93db7c4b%3A0x80c81a5b1f48f4f6!2sSultanpur%2C%20New%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1620123456789!5m2!1sen!2sin"
+          width="100%"
+          height="350"
+          style="border:0; border-radius: 16px;"
+          allowfullscreen=""
+          loading="lazy"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ TESTIMONIALS (CAROUSEL) ══════ -->
+  <section class="testimonials section-pad">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Testimonials</span>
+        <h2 class="section-title">What Our Guests <em>Say</em></h2>
+      </div>
+
+      <div class="testimonials-carousel-wrapper reveal-up">
+        <button class="carousel-prev" id="carouselPrev"><i class="ri-arrow-left-s-line"></i></button>
+        <div class="testimonials-carousel" id="testimonialsCarousel">
+          <div class="testi-track" id="testiTrack">
+            <div class="testi-card glass-card">
+              <div class="testi-stars">★★★★★</div>
+              <p class="testi-quote">"The lamb raan was unlike anything I've ever tasted. The ambiance, the service, and the food — Savora Kitchen is in a league of its own. We've been coming here for 6 years."</p>
+              <div class="testi-author">
+                <div class="testi-avatar">
+                  <img src="https://i.pravatar.cc/80?img=3" alt="Priya S" loading="lazy" />
+                </div>
+                <div>
+                  <strong>Priya Sharma</strong>
+                  <span>Food Blogger, Delhi</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testi-card glass-card">
+              <div class="testi-stars">★★★★★</div>
+              <p class="testi-quote">"We celebrated our anniversary here. The private dining setup was magical. Chef Arjun personally came to greet us — that personal touch made the evening unforgettable."</p>
+              <div class="testi-author">
+                <div class="testi-avatar">
+                  <img src="https://i.pravatar.cc/80?img=12" alt="Rohan M" loading="lazy" />
+                </div>
+                <div>
+                  <strong>Rohan & Meera</strong>
+                  <span>Anniversary Dinner</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testi-card glass-card">
+              <div class="testi-stars">★★★★★</div>
+              <p class="testi-quote">"From the moment you walk in, you know this is different. The truffle risotto was absolutely heavenly. Savora is my go-to recommendation for clients visiting Delhi."</p>
+              <div class="testi-author">
+                <div class="testi-avatar">
+                  <img src="https://i.pravatar.cc/80?img=47" alt="Kabir V" loading="lazy" />
+                </div>
+                <div>
+                  <strong>Kabir Verma</strong>
+                  <span>Business Executive</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testi-card glass-card">
+              <div class="testi-stars">★★★★★</div>
+              <p class="testi-quote">"The chocolate fondant is absolutely divine. But honestly, it's the entire package — the lighting, the music, the food — that keeps me coming back every month."</p>
+              <div class="testi-author">
+                <div class="testi-avatar">
+                  <img src="https://i.pravatar.cc/80?img=25" alt="Aditi R" loading="lazy" />
+                </div>
+                <div>
+                  <strong>Aditi Rao</strong>
+                  <span>Regular Guest</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-next" id="carouselNext"><i class="ri-arrow-right-s-line"></i></button>
+      </div>
+      <div class="carousel-dots" id="carouselDots"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ GALLERY ═══════════ -->
+  <section id="gallery" class="gallery section-pad dark-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label light">Gallery</span>
+        <h2 class="section-title light">A Visual <em>Feast</em></h2>
+      </div>
+      <div class="gallery-grid reveal-up">
+        <div class="g-item tall" data-src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Restaurant interior" loading="lazy" />
+          <div class="g-overlay"><i class="ri-zoom-in-line"></i></div>
+        </div>
+        <div class="g-item" data-src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&q=80" alt="Signature lamb dish" loading="lazy" />
+          <div class="g-overlay"><i class="ri-zoom-in-line"></i></div>
+        </div>
+        <div class="g-item" data-src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=500&q=80" alt="Risotto" loading="lazy" />
+          <div class="g-overlay"><i class="ri-zoom-in-line"></i></div>
+        </div>
+        <div class="g-item wide" data-src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=700&q=80" alt="Chef at work" loading="lazy" />
+          <div class="g-overlay"><i class="ri-zoom-in-line"></i></div>
+        </div>
+        <div class="g-item" data-src="https://images.unsplash.com/photo-1484723091739-30990ca4f6a?w=900&q=80">
+          <img src="https://www.midwestliving.com/thmb/lML3-aFbmWNHGXRqLMfnTUt7Pbg=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/KH_020624_MDWL0264FINAL-copy2_preview-48597259de2941d8bbef7abadb8ed041.jpg" alt="Dessert" loading="lazy" />
+          <div class="g-overlay"><i class="ri-zoom-in-line"></i></div>
+        </div>
+        <div class="g-item tall" data-src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500&q=80" alt="Signature cocktail" loading="lazy" />
+          <div class="g-overlay"><i class="ri-zoom-in-line"></i></div>
+        </div>
+        <div class="g-item" data-src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&q=80" alt="Salmon" loading="lazy" />
+          <div class="g-overlay"><i class="ri-zoom-in-line"></i></div>
+        </div>
+        <div class="g-item" data-src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900&q=80">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=500&q=80" alt="Food spread" loading="lazy" />
+          <div class="g-overlay"><i class="ri-zoom-in-line"></i></div>
+        </div>
+      </div>
+    </div>
+    <div class="lightbox" id="lightbox">
+      <button class="lb-close" id="lbClose"><i class="ri-close-line"></i></button>
+      <button class="lb-prev" id="lbPrev"><i class="ri-arrow-left-s-line"></i></button>
+      <div class="lb-img-wrap">
+        <img src="" alt="Gallery image" id="lbImg" />
+      </div>
+      <button class="lb-next" id="lbNext"><i class="ri-arrow-right-s-line"></i></button>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ CHEF ════════════ -->
+  <section id="chefs" class="chefs section-pad">
+    <div class="container">
+      <div class="deco-text" aria-hidden="true">Chef</div>
+      <div class="chef-wrap">
+        <div class="chef-img-side reveal-left">
+          <div class="chef-img-frame">
+            <img src="https://images.unsplash.com/photo-1622021142947-da7dedc7c39a?w=700&q=80" alt="Chef Arjun Mehta" loading="lazy" />
+          </div>
+          <div class="chef-exp-badge glass-card">
+            <strong>16</strong>
+            <span>Years of Culinary Excellence</span>
+          </div>
+        </div>
+        <div class="chef-text reveal-right">
+          <span class="section-label">Meet the Artist</span>
+          <h2 class="section-title">Chef <em>Arjun Mehta</em></h2>
+          <p class="chef-role">Executive Chef & Co-Founder</p>
+          <blockquote class="chef-quote">
+            "Cooking is not just nourishment. It is memory, love, and culture on a plate. At Savora, every dish we create is our letter to the world."
+          </blockquote>
+          <p class="chef-bio">
+            Trained at the Culinary Institute of America and Le Cordon Bleu Paris, Chef Arjun Mehta returned to India with a singular mission: to honour Indian flavours with world-class technique. His philosophy of 'rooted innovation' has earned Savora Kitchen three consecutive "Best Fine Dining" awards in Delhi.
+          </p>
+          <div class="chef-awards">
+            <div class="c-award"><i class="ri-award-fill"></i><span>Best Fine Dining 2022–24</span></div>
+            <div class="c-award"><i class="ri-star-fill"></i><span>Times Food Award</span></div>
+            <div class="c-award"><i class="ri-global-line"></i><span>Le Cordon Bleu Certified</span></div>
+          </div>
+          <div class="chef-socials">
+            <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+            <a href="#" aria-label="YouTube"><i class="ri-youtube-line"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ FOOTER ════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo">
+            <span class="logo-script">Savora</span>
+            <span class="logo-sub">K I T C H E N</span>
+          </a>
+          <p>A fine dining experience rooted in tradition, elevated by craft. Join us for a meal you'll remember forever.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+            <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+            <a href="#" aria-label="YouTube"><i class="ri-youtube-line"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#dishes">Featured Dishes</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#reservation">Reservations</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Dining Hours</h4>
+          <ul>
+            <li><span>Monday – Friday</span><span>12 PM – 11 PM</span></li>
+            <li><span>Saturday – Sunday</span><span>11 AM – 12 AM</span></li>
+            <li><span>Public Holidays</span><span>12 PM – 10 PM</span></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Stay in the Know</h4>
+          <p>Subscribe for seasonal menus, special events, and exclusive offers.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="your@email.com" required />
+            <button type="submit"><i class="ri-send-plane-fill"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2024 Savora Kitchen. All rights reserved.</p>
+        <p>Crafted with ♥ by <a href="#" target="_blank" rel="noopener">Velora Web Tech</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════ BACK TO TOP ═══════ -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="ri-arrow-up-s-line"></i>
+  </button>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
